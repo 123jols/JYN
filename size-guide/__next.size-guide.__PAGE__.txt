@@ -1,0 +1,28 @@
+2:"$Sreact.fragment"
+3:"/JYN/_next/static/chunks/2dsg2tdg1yxy8.js"
+4:"/JYN/_next/static/chunks/31voczpmfdori.js"
+5:"/JYN/_next/static/chunks/3hmr6p6y-y92f.js"
+6:I[39756,["$3","$4","$5"],"default"]
+7:I[37457,["$3","$4","$5"],"default"]
+c:"/JYN/_next/static/chunks/3brz5yt3clpvc.js"
+d:I[24112,["$3","$4","$5","$c"],"SizeGuide"]
+e:I[97367,["$3","$4","$5"],"OutletBoundary"]
+f:"$Sreact.suspense"
+12:"ViewportBoundary"
+13:I[97367,["$3","$4","$5"],"$12"]
+14:"MetadataBoundary"
+15:I[97367,["$3","$4","$5"],"$14"]
+16:I[27201,["$3","$4","$5"],"IconMark"]
+9:X
+9:C
+a:X
+b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[["$","header",null,{"className":"wrap pt-28 pb-10 md:pt-40 md:pb-14","children":[["$","h1",null,{"className":"display text-[clamp(1.9rem,6.4vw,5.5rem)]","children":"Size guide"}],["$","div",null,{"className":"mt-5 max-w-[56ch] text-lg text-ivory/75","children":"Our tees are cut oversized. Take your usual size for the full drape, or one down for a closer fit."}]]}],["$","div",null,{"className":"wrap pb-28","children":["$","div",null,{"className":"max-w-3xl","children":["$","$Ld",null,{}]}]}]],[["$","script","script-0",{"src":"/JYN/_next/static/chunks/3brz5yt3clpvc.js","async":true}]],["$","$Le",null,{"children":["$","$f",null,{"name":"Next.MetadataOutlet","children":"$@10"}]}]]}],"p":"$@11","v":null,"s":"$a"}}]]
+1:[["children",{"s":"size-guide","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@8","v":"$9","s":"$a"},"c":"$Qb"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L13",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#080909"}]]}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Size guide — JYN"}],["$","meta","1",{"name":"description","content":"JYN is independent streetwear from the Philippines. Heavy tees drawn from mountains and the zodiac."}],["$","meta","2",{"property":"og:title","content":"Size guide — JYN"}],["$","meta","3",{"property":"og:description","content":"JYN is independent streetwear from the Philippines. Heavy tees drawn from mountains and the zodiac."}],["$","meta","4",{"property":"og:site_name","content":"JYN"}],["$","meta","5",{"property":"og:locale","content":"en_PH"}],["$","meta","6",{"property":"og:image","content":"https://123jols.github.io/JYN/og.jpg"}],["$","meta","7",{"property":"og:image:width","content":"1200"}],["$","meta","8",{"property":"og:image:height","content":"630"}],["$","meta","9",{"property":"og:image:alt","content":"JYN tees floating over a night mountain range"}],["$","meta","10",{"property":"og:type","content":"website"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Size guide — JYN"}],["$","meta","13",{"name":"twitter:description","content":"JYN is independent streetwear from the Philippines. Heavy tees drawn from mountains and the zodiac."}],["$","meta","14",{"name":"twitter:image","content":"https://123jols.github.io/JYN/og.jpg"}],["$","meta","15",{"name":"twitter:image:alt","content":"JYN tees floating over a night mountain range"}],["$","meta","16",{"name":"twitter:image:width","content":"1200"}],["$","meta","17",{"name":"twitter:image:height","content":"630"}],["$","link","18",{"rel":"icon","href":"/JYN/icon.png?icon.0ldlf0ag95www.png","sizes":"512x512","type":"image/png"}],["$","link","19",{"rel":"apple-touch-icon","href":"/JYN/apple-icon.png?apple-icon.1bk8i6lttxd64.png","sizes":"180x180","type":"image/png"}],["$","$L16","20",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@17","v":null,"s":"$a"}},"u":"$@18","b":"tEFjzZoPtvsMWUtOWVKFc"}
+10:null
+18:true
+a:300
+a:C
+8:"$undefined"
+17:"$undefined"
+11:"$undefined"
