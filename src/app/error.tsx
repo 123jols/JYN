@@ -1,0 +1,2 @@
+"use client";
+export default function Error({ reset }: { error: Error; reset: () => void }) { return <section className="wrap flex min-h-[80svh] flex-col items-start justify-center"><h1 className="display text-[clamp(1.8rem,6vw,5rem)]">The trail broke</h1><p className="mt-4 text-lg text-ivory/75">This page didn’t load. Your bag is safe.</p><button className="btn btn-solid mt-7" onClick={reset}>Try again</button></section>; }

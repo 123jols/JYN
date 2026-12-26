@@ -1,0 +1,13 @@
+/** Lookbook frames. Swap an image by replacing its file in public/lookbook, or change `src`.
+    x and y are hotspot positions in percent. */
+export type Look = { id: string; src: string; w: number; h: number; alt: string; title: string; world: "earth" | "stars"; spots: { x: number; y: number; handle: string; colour: string }[] };
+export const looks: Look[] = [
+  { id: "ridge", src: "/lookbook/look-pass.webp", w: 2200, h: 1050, title: "Above the tree line", world: "earth", alt: "Forest green Adventure Awaits tee floating over a dark mountain pass", spots: [{ x: 70, y: 42, handle: "adventure-awaits-forest-tee", colour: "forest" }] },
+  { id: "camp", src: "/lookbook/look-camp.webp", w: 1400, h: 1750, title: "First fire", world: "earth", alt: "Black Adventure Awaits tee with flame print above a lit tent and moonlit ridge", spots: [{ x: 50, y: 32, handle: "adventure-awaits-oversized-tee", colour: "black" }] },
+  { id: "macro-fire", src: "/lookbook/look-macro-fire.webp", w: 1700, h: 1532, title: "Ink on ash", world: "earth", alt: "Close-up of the ivory tent and pine print on washed charcoal cotton", spots: [{ x: 45, y: 72, handle: "adventure-awaits-washed-tee", colour: "charcoal" }] },
+  { id: "twins", src: "/lookbook/look-twins.webp", w: 1400, h: 1750, title: "The twins", world: "stars", alt: "Black Gemini tee in front of two marble faces, one green and one ivory", spots: [{ x: 50, y: 80, handle: "gemini-vintage-black-tee", colour: "black" }] },
+  { id: "hang-black", src: "/lookbook/look-hang-black.webp", w: 1800, h: 2298, title: "Sea-goat", world: "stars", alt: "Photograph of the black Pisces × Capricorn tee on a hanger", spots: [{ x: 60, y: 50, handle: "pisces-capricorn-tee", colour: "black" }] },
+  { id: "macro-gemini", src: "/lookbook/look-macro-gemini.webp", w: 1700, h: 1532, title: "Marble and gold", world: "stars", alt: "Close-up of the Gemini print, two faces in green and ivory marble", spots: [{ x: 48, y: 50, handle: "gemini-oversized-tee", colour: "white" }] },
+  { id: "ivory", src: "/lookbook/look-ivory.webp", w: 1800, h: 1200, title: "Two of one", world: "stars", alt: "Ivory and white Gemini tees side by side in warm light", spots: [{ x: 33, y: 48, handle: "gemini-oversized-tee", colour: "ivory" }, { x: 71, y: 56, handle: "gemini-oversized-tee", colour: "white" }] },
+  { id: "hang-pisces", src: "/lookbook/look-hang-pisces.webp", w: 1800, h: 1406, title: "Black, white, both", world: "stars", alt: "Photograph of the black and white Pisces × Capricorn tees hanging together", spots: [{ x: 28, y: 48, handle: "pisces-capricorn-tee", colour: "black" }, { x: 71, y: 44, handle: "pisces-capricorn-tee", colour: "white" }] },
+];

@@ -1,0 +1,11 @@
+node_modules
+.next
+.env*
+!.env.example
+pipeline/work
+pipeline/_l*
+*.tsbuildinfo
+tests/shots
+pipeline/campaign
+.next-pages
+__pycache__
